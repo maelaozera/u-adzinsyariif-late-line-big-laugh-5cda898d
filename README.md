@@ -1,6 +1,6 @@
 [![Late Line, Big Laugh](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![Rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/maelaozera/late-line-big-laugh-20261203/rank.svg)](https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![Reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/maelaozera/late-line-big-laugh-20261203/reward.svg)](https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/maelaozera/u-adzinsyariif-late-line-big-laugh-5cda898d/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/maelaozera/u-adzinsyariif-late-line-big-laugh-5cda898d/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 
 # Late Line, Big Laugh
 
